@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Animated Banner */
+.banner {
+    background: linear-gradient(270deg, #007bff, #00c6ff);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    animation: slideBg 5s infinite alternate;
+}
+
+@keyframes slideBg {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+/* Content */
+.content {
+    text-align: center;
+    margin: 30px;
+}
+
+/* Form Styling */
+.form-section {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Error message */
+#errorMsg {
+    color: red;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .banner {
+        padding: 30px 10px;
+    }
+}
